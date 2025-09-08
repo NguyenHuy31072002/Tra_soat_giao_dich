@@ -1,0 +1,6 @@
+fastapi
+psycopg2-binary
+google-genai
+opencv-python-headless
+uvicorn
+python-multipart

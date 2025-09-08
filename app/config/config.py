@@ -1,0 +1,6 @@
+DATABASE_NAME="tra_soat_giao_dich"
+DATABASE_USER="postgres"
+DATABASE_PASSWORD="123456"
+DATABASE_HOST="host.docker.internal"
+DATABASE_PORT="5432"
+API_KEY="your_api_key"
